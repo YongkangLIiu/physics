@@ -1,0 +1,289 @@
+﻿1
+00:00:00,494 --> 00:00:01,674
+听。
+Listen.
+
+2
+00:00:03,160 --> 00:00:07,127
+这道信号在宇宙中走了约十三亿年
+That signal traveled for 1.3 billion years
+
+3
+00:00:07,149 --> 00:00:08,485
+才抵达地球。
+just to reach us.
+
+4
+00:00:08,744 --> 00:00:10,153
+早在我们听见它之前
+Long before we heard it,
+
+5
+00:00:10,175 --> 00:00:13,230
+方程就已预言，音调会越来越高。
+equations told us how its pitch would rise.
+
+6
+00:00:17,619 --> 00:00:19,320
+月亮为什么不掉下来？
+Why doesn't the Moon fall?
+
+7
+00:00:19,744 --> 00:00:21,726
+牛顿发现，月亮一直在下落。
+Newton realized it does.
+
+8
+00:00:21,994 --> 00:00:24,592
+月亮横向飞行的速度足够快
+The Moon moves sideways so fast
+
+9
+00:00:24,614 --> 00:00:27,880
+它一边下落，一边绕过了地球。
+that as it falls, it keeps missing the Earth.
+
+10
+00:00:27,952 --> 00:00:31,684
+苹果落地，月亮绕行，遵循同一条定律。
+One law for a falling apple and an orbiting moon.
+
+11
+00:00:32,285 --> 00:00:36,065
+麦克斯韦把电和磁统一起来时
+When Maxwell united electricity and magnetism,
+
+12
+00:00:36,087 --> 00:00:38,918
+方程中出现了一种波。
+a wave emerged from his equations.
+
+13
+00:00:39,202 --> 00:00:40,982
+他算出了波速。
+He calculated its speed.
+
+14
+00:00:41,119 --> 00:00:42,989
+竟与光速吻合。
+It matched the speed of light.
+
+15
+00:00:43,160 --> 00:00:46,519
+光本身，就是电磁波。
+Light itself is an electromagnetic wave.
+
+16
+00:00:47,452 --> 00:00:51,638
+想象你手握苹果，身在自由下落的电梯里。
+Imagine holding that apple in a freely falling elevator.
+
+17
+00:00:51,910 --> 00:00:53,090
+松手。
+Let go.
+
+18
+00:00:53,369 --> 00:00:55,009
+它悬在了你身旁。
+It floats beside you.
+
+19
+00:00:55,494 --> 00:00:57,485
+从这种失重感出发
+From that feeling of weightlessness,
+
+20
+00:00:57,507 --> 00:01:00,771
+爱因斯坦建立了全新的引力理论。
+Einstein built a new theory of gravity.
+
+21
+00:01:01,077 --> 00:01:02,844
+物质使时空弯曲。
+Matter curves spacetime.
+
+22
+00:01:02,994 --> 00:01:05,753
+自由下落的物体沿着弯曲的时空运动。
+Falling bodies follow those curves.
+
+23
+00:01:06,244 --> 00:01:10,957
+1916 年，他算出时空也能泛起涟漪。
+And in 1916, he found that spacetime could ripple.
+
+24
+00:01:11,869 --> 00:01:15,364
+让电子射向两条狭缝
+Send electrons toward two narrow slits,
+
+25
+00:01:15,386 --> 00:01:16,663
+每次只发射一个。
+one at a time.
+
+26
+00:01:16,952 --> 00:01:18,663
+每个电子都留下一个光点。
+Each leaves a single dot.
+
+27
+00:01:19,119 --> 00:01:20,299
+继续。
+Keep going.
+
+28
+00:01:21,244 --> 00:01:22,561
+条纹浮现了。
+Stripes appear.
+
+29
+00:01:22,702 --> 00:01:25,674
+这是波相互干涉的标志。
+The signature of waves interfering.
+
+30
+00:01:26,035 --> 00:01:30,193
+薛定谔方程描述了波函数如何演化。
+Schrödinger's equation describes how the wave evolves.
+
+31
+00:01:30,327 --> 00:01:32,801
+马克斯·玻恩看出了它的含义。
+Max Born saw what it could tell us.
+
+32
+00:01:32,910 --> 00:01:36,352
+我们能算出电子出现在这里或那里的概率。
+The odds of finding an electron here, or here.
+
+33
+00:01:37,119 --> 00:01:39,740
+量子场论又向前走了一步。
+Quantum field theory goes further.
+
+34
+00:01:39,869 --> 00:01:42,716
+一个粒子，就是场中的一朵浪花。
+A particle is a ripple in a field.
+
+35
+00:01:43,327 --> 00:01:46,539
+希格斯等人提出，有一种场
+Peter Higgs and others proposed a field
+
+36
+00:01:46,561 --> 00:01:49,240
+能赋予某些粒子质量。
+that gives certain particles their mass.
+
+37
+00:01:49,494 --> 00:01:54,222
+48 年后，在质子碰撞的碎片中
+Forty-eight years later, amid the debris of proton collisions,
+
+38
+00:01:54,244 --> 00:01:56,287
+物理学家找到了这个场的激发。
+physicists found its ripple.
+
+39
+00:01:56,619 --> 00:01:58,113
+希格斯玻色子。
+The Higgs boson.
+
+40
+00:01:59,452 --> 00:02:02,680
+2015 年 9 月 14 日
+Then, on September 14th, 2015,
+
+41
+00:02:02,702 --> 00:02:06,607
+地球上两座探测器记录到极微小的距离变化
+two detectors on Earth registered a tiny change in distance,
+
+42
+00:02:06,629 --> 00:02:08,447
+两次记录只相隔 7 毫秒。
+seven milliseconds apart.
+
+43
+00:02:09,327 --> 00:02:12,488
+两个黑洞绕着彼此旋转，越靠越近
+Two black holes had spiraled toward each other,
+
+44
+00:02:12,510 --> 00:02:14,464
+越来越快
+faster and faster,
+
+45
+00:02:14,486 --> 00:02:16,174
+直至合二为一。
+until they became one.
+
+46
+00:02:17,202 --> 00:02:19,669
+把测到的距离变化转化为声音。
+Turn those measurements into sound.
+
+47
+00:02:19,691 --> 00:02:20,871
+再听一次。
+Listen again.
+
+48
+00:02:22,910 --> 00:02:25,210
+一条曲线，来自方程。
+One curve from the equations.
+
+49
+00:02:25,285 --> 00:02:27,056
+另一条，来自探测器。
+One from the detectors.
+
+50
+00:02:27,327 --> 00:02:28,944
+同一声由低到高的啁啾。
+The same rising note.
+
+51
+00:02:29,910 --> 00:02:33,277
+可如果粒子是量子场中的涟漪
+But if particles are ripples in quantum fields,
+
+52
+00:02:33,299 --> 00:02:35,493
+时空本身，也有量子性质吗？
+is spacetime itself quantum?
+
+53
+00:02:36,452 --> 00:02:38,546
+我们计划到太空中去听
+We plan to listen from space,
+
+54
+00:02:38,568 --> 00:02:41,480
+用激光连接三艘航天器
+with three spacecraft linked by lasers
+
+55
+00:02:41,502 --> 00:02:43,754
+它们相隔数百万公里。
+across millions of kilometers.
+
+56
+00:02:44,285 --> 00:02:48,945
+或许有一天，我们能听到比群星更古老的引力波。
+One day, we may hear waves older than the first stars.
+
+57
+00:02:49,910 --> 00:02:51,589
+如果下一次听到的声音
+What if the next sound we hear
+
+58
+00:02:51,611 --> 00:02:54,041
+是所有方程都未曾预言的呢？
+is one no equation predicted?
